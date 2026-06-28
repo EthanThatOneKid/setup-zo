@@ -1,0 +1,26 @@
+name: setup-zo
+description: Validate and normalize Zo sync protocol config for a GitHub repository.
+inputs:
+  config-path:
+    description: Primary config path.
+    required: false
+    default: .github-zo.yml
+  fallback-config-path:
+    description: Legacy fallback config path.
+    required: false
+    default: .zo-gh.yml
+outputs:
+  config-path:
+    description: The config file that was loaded.
+  config-json:
+    description: Normalized config as compact JSON.
+  decision-json:
+    description: Decision payload for the current GitHub event.
+  should-sync:
+    description: Whether the current event should sync now.
+runs:
+  using: node20
+  main: dist/index.js
+branding:
+  icon: shuffle
+  color: purple

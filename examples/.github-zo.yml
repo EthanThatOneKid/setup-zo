@@ -1,0 +1,12 @@
+version: "1"
+sync:
+  branch: main
+  sourcePath: .
+  targetPath: /Projects/my-app
+  direction: github-to-zo
+  events:
+    - push
+    - workflow_dispatch
+notifications:
+  commitComments: false
+  statusComments: false

@@ -1,0 +1,16 @@
+{
+  "name": "setup-zo",
+  "private": true,
+  "type": "module",
+  "description": "Reference implementation of the Zo sync protocol and GitHub Action installer",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "bun test",
+    "build": "bun build src/index.ts --outfile dist/index.js --target=node"
+  },
+  "dependencies": {
+    "@actions/core": "^1.11.1",
+    "yaml": "^2.8.1",
+    "zod": "^3.25.76"
+  }
+}
