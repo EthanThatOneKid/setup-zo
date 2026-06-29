@@ -1,5 +1,5 @@
 name: setup-zo
-description: Validate and normalize Zo sync protocol config for a GitHub repository.
+description: Validate and normalize Zo sync protocol config for syncing a GitHub repository to a Zo cloud computer (https://docs.zocomputer.com).
 inputs:
   config-path:
     description: Primary config path.
